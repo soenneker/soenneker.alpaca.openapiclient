@@ -104,7 +104,7 @@ namespace Soenneker.Alpaca.OpenApiClient.Models
             writer.WriteGuidValue("party_id", PartyId);
             writer.WriteStringValue("revision", Revision);
             writer.WriteDateTimeOffsetValue("signed_at", SignedAt);
-            writer.WriteGuidValue("signer_party_id", SignerPartyId);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteGuidValue("signer_party_id", SignerPartyId);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

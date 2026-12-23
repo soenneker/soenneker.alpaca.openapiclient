@@ -2,7 +2,7 @@
   "descriptionHash": "CC5A68678C6E118ADC3E136EDF84D09FA279042AC5264C7FA6C58DA5A272D0838ABEE0ADD2F04502E96C8F5487D91A532B513E98EC85C3AEA36D0F19AB9303B4",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "AlpacaOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Alpaca.OpenApiClient",
